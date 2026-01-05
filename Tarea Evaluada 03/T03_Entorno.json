@@ -1,0 +1,50 @@
+[
+    {
+        "x": 0.3,
+        "y": 73.3,
+        "heading": 89.8,
+        "obstaculo_izq": 49.82925203252032,
+        "obstaculo_der": 11.124049261176117,
+        "hay_obstaculo_izq": false,
+        "hay_obstaculo_der": true,
+        "obstaculo_frente": 14.075,
+        "distancia_segmento": 73.30061391284524,
+        "distancia_total": 73.30061391284524
+    },
+    {
+        "x": -72.1,
+        "y": 73.8,
+        "heading": 180.2,
+        "obstaculo_izq": 46.235749158249156,
+        "obstaculo_der": 12.247268390398995,
+        "hay_obstaculo_izq": false,
+        "hay_obstaculo_der": true,
+        "obstaculo_frente": 14.63013698630137,
+        "distancia_segmento": 72.40172649875139,
+        "distancia_total": 145.70234041159662
+    },
+    {
+        "x": -72.3,
+        "y": 29.2,
+        "heading": 270.9,
+        "obstaculo_izq": 14.08020986837056,
+        "obstaculo_der": 36.13796010709505,
+        "hay_obstaculo_izq": true,
+        "hay_obstaculo_der": false,
+        "obstaculo_frente": 14.63013698630137,
+        "distancia_segmento": 44.60044842823892,
+        "distancia_total": 190.30278883983556
+    },
+    {
+        "x": -134.2,
+        "y": 28.6,
+        "heading": 180.3,
+        "obstaculo_izq": 12.863545677625169,
+        "obstaculo_der": 12.367246805242345,
+        "hay_obstaculo_izq": true,
+        "hay_obstaculo_der": true,
+        "obstaculo_frente": 14.63013698630137,
+        "distancia_segmento": 61.90290784769322,
+        "distancia_total": 252.20569668752879
+    }
+]
